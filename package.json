@@ -1,0 +1,1 @@
+{"description":"Writes a one-line excuse for wearing pajamas all day to /output/entry.txt","name":"pajamas-all-day-excuse","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
